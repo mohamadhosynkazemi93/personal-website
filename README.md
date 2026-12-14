@@ -199,3 +199,7 @@ My personal website and portfolio.
 **Learn • Build • Create • Innovate**
 
 </div>
+
+## 📊 GitHub Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohamadhosynkazemi93&theme=react-dark&hide_border=true&area=true)
