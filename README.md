@@ -177,6 +177,23 @@ My personal website and portfolio.
 
 <div align="center">
 
+<h2 align="center">📬 Contact Me</h2>
+
+<p align="center">
+  <a href="https://github.com/mohamadhosynkazemi93">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@DigitalForge_1">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/_digitalforge.studio/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://t.me/Mk_8893">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+</p>
+
 ### 💜 Thanks For Visiting My Profile!
 
 **Learn • Build • Create • Innovate**
