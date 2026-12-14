@@ -1,5 +1,11 @@
 
 <div align="center">
+  <img src="assets/banner.png" width="100%" alt="Mohammad Hossein Kazemi Banner">
+</div>
+
+---
+
+<div align="center">
 
 # 👋 Hi, I'm Mohammad Hossein Kazemi
 
