@@ -152,3 +152,33 @@ My personal website and portfolio.
 </div>
 
 ---
+
+---
+
+<h2 align="center">📬 Connect With Me</h2>
+
+<p align="center">
+  Let's connect and create something amazing!
+</p>
+
+<div align="center">
+
+<a href="https://github.com/mohamadhosynkazemi93">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@DigitalForge_1">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks For Visiting My Profile!
+
+**Learn • Build • Create • Innovate**
+
+</div>
