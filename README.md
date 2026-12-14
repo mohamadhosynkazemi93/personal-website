@@ -204,3 +204,7 @@ My personal website and portfolio.
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93&show_icons=true&theme=tokyonight&hide_border=true)
+
+## 👀 Profile Visitors
+
+![Visitors](https://komarev.com/ghpvc/?username=mohamadhosynkazemi93&label=Profile%20Views&color=8A2BE2&style=for-the-badge)
