@@ -244,3 +244,17 @@ My personal website and portfolio.
 
 ---
 
+
+---
+
+<div align="center">
+
+  ### 💙 Thanks for Visiting!
+
+  **Thanks for checking out my GitHub profile!**
+
+  ⭐ If you like my projects, consider giving them a star.
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=footer" width="100%" alt="Footer">
+
+</div>
