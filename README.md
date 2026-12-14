@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Mohamad Hosyn Kazemi
+# 👋 Hi, I'm Mohammad Hossein Kazemi
 
 ### Developer | Tech Enthusiast | Lifelong Learner
 
