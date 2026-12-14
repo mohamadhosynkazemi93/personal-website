@@ -200,6 +200,7 @@ My personal website and portfolio.
 
 </div>
 
-## 📊 GitHub Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohamadhosynkazemi93&theme=react-dark&hide_border=true&area=true)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93&show_icons=true&theme=tokyonight&hide_border=true)
