@@ -92,3 +92,63 @@ My personal website and portfolio.
 </div>
 
 ---
+
+---
+
+<h2 align="center">🚀 My Projects & Activities</h2>
+
+<p align="center">
+  Exploring technology, creativity and innovation.
+</p>
+
+<table width="100%">
+<tr>
+<td align="center" width="50%">
+<h3>🌐 Web Development</h3>
+<p>Building modern and responsive websites.</p>
+</td>
+<td align="center" width="50%">
+<h3>💻 Programming</h3>
+<p>Writing code and developing applications.</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>🎨 Graphic Design</h3>
+<p>Creating digital designs and visual experiences.</p>
+</td>
+<td align="center">
+<h3>🎬 Video Editing</h3>
+<p>Editing videos and creating visual content.</p>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>🤖 AI & Technology</h3>
+<p>Exploring artificial intelligence and new technologies.</p>
+</td>
+<td align="center">
+<h3>📱 Content Creation</h3>
+<p>Creating content for digital platforms.</p>
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93&show_icons=true&theme=tokyonight&hide_border=true" width="90%" />
+</div>
+
+---
+
+<h2 align="center">🌟 My Philosophy</h2>
+
+<div align="center">
+  <h3>Learn • Build • Create • Innovate</h3>
+  <p>Every day is an opportunity to learn something new.</p>
+</div>
+
+---
