@@ -237,3 +237,9 @@ My personal website and portfolio.
 </td>
 </tr>
 </table>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mohamadhosynkazemi93&theme=discord&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies" />
+</p>
