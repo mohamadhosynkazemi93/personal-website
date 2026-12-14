@@ -208,3 +208,32 @@ My personal website and portfolio.
 ## 👀 Profile Visitors
 
 ![Visitors](https://komarev.com/ghpvc/?username=mohamadhosynkazemi93&label=Profile%20Views&color=8A2BE2&style=for-the-badge)
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3>🌐 Web Development</h3>
+<p>My web development projects and experiments.</p>
+<a href="https://github.com/mohamadhosynkazemi93">View Projects</a>
+</td>
+<td width="50%">
+<h3>🤖 AI & Technology</h3>
+<p>Exploring artificial intelligence and new technologies.</p>
+<a href="https://github.com/mohamadhosynkazemi93">View Projects</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🎨 Graphic Design</h3>
+<p>Creative designs and visual experiments.</p>
+<a href="https://github.com/mohamadhosynkazemi93">View Projects</a>
+</td>
+<td width="50%">
+<h3>🎬 Video Editing</h3>
+<p>Video editing and content creation.</p>
+<a href="https://github.com/mohamadhosynkazemi93">View Projects</a>
+</td>
+</tr>
+</table>
