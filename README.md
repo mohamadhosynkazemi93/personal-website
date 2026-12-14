@@ -241,3 +241,11 @@ My personal website and portfolio.
 
 <p align="center">
   <img src="https://gitshine.com/trophy?username=mohamadhosynkazemi93&theme=discord&no-frame=true&no-bg=true&margin-w=8" width="100%" alt="GitHub Trophies" />
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamadhosynkazemi93&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="100%">
+</div>
