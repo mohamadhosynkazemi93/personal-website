@@ -1,4 +1,3 @@
-بیا همین رو ادامه بده فقط زیبا بشود<div align="center">
   <img src="assets/banner.png" width="100%" alt="Mohammad Hossein Kazemi Banner">
 </div>
 
