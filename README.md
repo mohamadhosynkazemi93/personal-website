@@ -73,3 +73,22 @@ My personal website and portfolio.
 **Keep Coding!**
 
 </div>
+
+---
+
+<h2 align="center">⚡ My Skills & Technologies</h2>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux&theme=dark" />
+</div>
+
+---
+
+<h2 align="center">🚀 My Goals</h2>
+
+<div align="center">
+  <p>Building creative projects and learning new technologies.</p>
+  <p>Always improving. Always creating.</p>
+</div>
+
+---
