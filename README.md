@@ -1,25 +1,19 @@
-# 👋 Hi, I'm Mohammad Hossein Kazemi!
 
-\<div align="center">
+# 👋 Hi, I'm Mohammad Hossein Kazemi
 
-\<img src="assets/banner.png" width="100%" alt="Mohammad Hossein Kazemi Banner" />
+<div align="center">
 
-\<br/>
+<img src="assets/banner.png" width="100%" alt="Profile Banner">
 
-### 💻 Developer | 🎨 Creative Designer | 🚀 Tech Enthusiast
+### 💻 Developer | 🎨 Designer | 🚀 Tech Enthusiast
 
-**Building Ideas • Creating Experiences • Exploring Technology**
+**Learn • Build • Create • Innovate**
 
-\<br/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mohamadhosynkazemi93)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@DigitalForge_1)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/_digitalforge.studio/)
 
-
-
-\
-
-
-
-
-\</div>
+</div>
 
 ---
 
@@ -27,153 +21,108 @@
 
 Hello! I'm **Mohammad Hossein Kazemi**.
 
-I'm passionate about technology, programming, creativity, and discovering new possibilities in the digital world.
+I'm passionate about programming, technology, creativity, and building digital experiences.
 
-- 💻 Interested in Web Development and Programming.
-- 🎨 Exploring Graphic Design and Digital Creativity.
-- 🎬 Interested in Video Editing and Content Creation.
-- 🤖 Exploring Artificial Intelligence and Emerging Technologies.
-- 🚀 Always learning, experimenting, and building new things.
-
-My goal is to turn creative ideas into useful digital experiences.
+- 💻 Web Development
+- 🎨 Graphic Design
+- 🎬 Video Editing
+- 🤖 Artificial Intelligence
+- 🚀 Learning New Technologies
 
 ---
 
 ## 🛠️ Skills & Technologies
 
-\<div align="center">
+<div align="center">
 
-### 💻 Programming & Development
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux&theme=dark">
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,python\&theme=dark)" />
-
-### ⚙️ Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" />
-
-\</div>
+</div>
 
 ---
 
-## 🚀 What I Do
+## 🚀 My Activities
 
-\<div align="center">
-
-|            🌐 Web Development            |                💻 Programming                |
-| :--------------------------------------: | :------------------------------------------: |
-| Creating modern and responsive websites. | Developing applications and coding projects. |
-
-|          🎨 Graphic Design         |          🎬 Video Editing          |
-| :--------------------------------: | :--------------------------------: |
-| Creating creative digital designs. | Editing videos and visual content. |
-
-|         🤖 AI & Technology         |           📱 Content Creation           |
-| :--------------------------------: | :-------------------------------------: |
-| Exploring AI and new technologies. | Creating content for digital platforms. |
-
-\</div>
-
----
-
-## 📂 Featured Projects
-
-\<div align="center">
-
-\<a href="[https://github.com/mohamadhosynkazemi93](https://github.com/mohamadhosynkazemi93)">
-\<img src="[https://img.shields.io/badge/🌐\_Web_Development-Explore_Projects-1572B6?style=for-the-badge](https://img.shields.io/badge/🌐_Web_Development-Explore_Projects-1572B6?style=for-the-badge)" />
-\</a>
-
-\<a href="[https://github.com/mohamadhosynkazemi93](https://github.com/mohamadhosynkazemi93)">
-\<img src="[https://img.shields.io/badge/🤖\_AI\_&\_Technology-Explore_Projects-8A2BE2?style=for-the-badge](https://img.shields.io/badge/🤖_AI_&_Technology-Explore_Projects-8A2BE2?style=for-the-badge)" />
-\</a>
-
-\<a href="[https://github.com/mohamadhosynkazemi93](https://github.com/mohamadhosynkazemi93)">
-\<img src="[https://img.shields.io/badge/🎨\_Creative_Design-Explore_Projects-E4405F?style=for-the-badge](https://img.shields.io/badge/🎨_Creative_Design-Explore_Projects-E4405F?style=for-the-badge)" />
-\</a>
-
-\<br/>\<br/>
-
-**Check out my repositories to discover my projects and experiments!**
-
-\</div>
+| Field | Description |
+|---|---|
+| 🌐 Web Development | Building modern websites |
+| 💻 Programming | Developing applications |
+| 🎨 Graphic Design | Creating digital artwork |
+| 🎬 Video Editing | Producing visual content |
+| 🤖 AI & Technology | Exploring new technologies |
+| 📱 Content Creation | Creating digital content |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="95%" src="[https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=15)" />
+<img src="https://github-readme-stats.vercel.app/api?username=mohamadhosynkazemi93&show_icons=true&theme=tokyonight&hide_border=true" width="95%">
 
-\<br/>\<br/>
+<br><br>
 
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=mohamadhosynkazemi93&theme=tokyonight&hide_border=true&border_radius=15](https://github-readme-streak-stats.herokuapp.com/?user=mohamadhosynkazemi93\&theme=tokyonight\&hide_border=true\&border_radius=15)" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamadhosynkazemi93&layout=compact&theme=tokyonight&hide_border=true" width="95%">
 
-\<br/>\<br/>
+<br><br>
 
-\<img width="95%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mohamadhosynkazemi93&layout=compact&theme=tokyonight&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamadhosynkazemi93\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=15)" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamadhosynkazemi93&theme=tokyonight&hide_border=true" width="95%">
 
-\</div>
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=mohamadhosynkazemi93&theme=discord&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=mohamadhosynkazemi93\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8)" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=mohamadhosynkazemi93&theme=discord&no-frame=true&no-bg=true" width="100%">
 
-\</div>
+</div>
 
 ---
 
 ## 🎯 My Goals
 
-- 🚀 Build creative and useful projects.
+- 🚀 Build amazing projects.
 - 💻 Improve my programming skills.
-- 🌐 Develop modern web experiences.
-- 🤖 Learn more about Artificial Intelligence.
-- 🎨 Combine technology with creativity.
-- 📚 Never stop learning and improving.
+- 🌐 Create modern websites.
+- 🤖 Explore Artificial Intelligence.
+- 🎨 Combine creativity with technology.
+- 📚 Never stop learning.
 
 ---
 
 ## 🌟 My Philosophy
 
-\<div align="center">
+<div align="center">
 
-### Learn • Build • Create • Innovate
+### LEARN • BUILD • CREATE • INNOVATE
 
-*Every day is an opportunity to learn something new.*
+*Every day is a new opportunity to become better.*
 
-**Think creatively. Code passionately. Build continuously.**
-
-\</div>
+</div>
 
 ---
 
-## 🤝 Let's Connect!
+## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/mohamadhosynkazemi93](https://github.com/mohamadhosynkazemi93)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" />
-\</a>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/mohamadhosynkazemi93)
 
-\<a href="[https://www.youtube.com/@DigitalForge_1](https://www.youtube.com/@DigitalForge_1)"> \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube)" /> \</a>
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@DigitalForge_1)
 
-\<a href="[https://www.instagram.com/\_digitalforge.studio/](https://www.instagram.com/_digitalforge.studio/)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" /> \</a>
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/_digitalforge.studio/)
 
-\<a href="[https://t.me/Mk_8893](https://t.me/Mk_8893)"> \<img src="[https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge\&logo=telegram)" /> \</a>
+[![Telegram](https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/Mk_8893)
 
-\<br/>\<br/>
+<br>
 
-### 💜 Thanks for Visiting My Profile!
+### 💜 Thanks For Visiting My Profile!
 
 **Keep Learning • Keep Building • Keep Innovating**
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4169E1,100:00C9FF&height=120&section=footer" width="100%">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4169E1,100:00C9FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:8A2BE2,50:4169E1,100:00C9FF\&height=120\&section=footer)" width="100%" />
-
-\</div>
+</div>
